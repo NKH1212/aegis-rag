@@ -75,7 +75,7 @@ Run `aegis-rag eval --markdown` to reproduce directly against `evals/golden_data
 ### 1. Install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/NKH1212/aegis-rag.git
 cd aegis-rag
 uv venv && uv pip install -e ".[dev]"
 ```
