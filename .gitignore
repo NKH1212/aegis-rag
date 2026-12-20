@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.local
+
+# Runtime artifacts & caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.aegis_data/
+traces/*.jsonl
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
